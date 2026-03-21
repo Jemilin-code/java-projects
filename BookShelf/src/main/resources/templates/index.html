@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org"> <!-- Required
+namespace -->
+<head>
+<meta charset="UTF-8">
+<title>BookShelf - Home</title>
+</head>
+<body>
+<h1>Welcome to BookShelf</h1>
+<p>Your personal library, online.</p>
+<nav>
+<ul>
+<!-- th:href is how Thymeleaf generates URLs -->
+<li><a th:href="@{/books/list}">Browse All Books</a></li>
+<li><a th:href="@{/books/add}">Add a New Book</a></li>
+</ul>
+</nav>
+</body>
+</html>
